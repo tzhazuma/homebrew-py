@@ -1,25 +1,25 @@
 {
   "brew": {
     "default_branch": "main",
-    "head_date": "2026-11-29T19:25:14Z",
-    "head_message": "Merge pull request #24820 from Homebrew/stale-receipt-reinstall-hint",
-    "head_sha": "17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
-    "head_url": "https://github.com/Homebrew/brew/commit/17fbd1a26be5a232c38ce78383adb3dd67c6eb13",
+    "head_date": "2026-12-07T08:56:08Z",
+    "head_message": "Merge pull request #24938 from dduugg/prefix-walk-single-lstat",
+    "head_sha": "2382914fabf5b30a3a4ea8ef86b1835ce9112d79",
+    "head_url": "https://github.com/Homebrew/brew/commit/2382914fabf5b30a3a4ea8ef86b1835ce9112d79",
     "release": {
-      "name": "7.0.18",
-      "published_at": "2026-11-30T08:53:23Z",
-      "tag": "7.0.18",
-      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.18"
+      "name": "7.0.19",
+      "published_at": "2026-12-02T19:59:00Z",
+      "tag": "7.0.19",
+      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.19"
     },
     "repo": "Homebrew/brew"
   },
-  "checked_at": "2026-11-30T09:34:34+00:00",
+  "checked_at": "2026-12-07T09:34:25+00:00",
   "core": {
     "default_branch": "main",
-    "head_date": "2026-11-30T06:41:12Z",
-    "head_message": "Merge pull request #328737 from Homebrew/bump-ktop-0.8.0",
-    "head_sha": "b5570a2ffd88fad8905e59a1e7d660c680876b01",
-    "head_url": "https://github.com/Homebrew/homebrew-core/commit/b5570a2ffd88fad8905e59a1e7d660c680876b01",
+    "head_date": "2026-12-07T09:20:13Z",
+    "head_message": "Merge pull request #330274 from Homebrew/MikeMcQuaid/dispatch/bombadillo/47785085402",
+    "head_sha": "29d382e343c517d68c9e7fc2ce3620cee6e15c2a",
+    "head_url": "https://github.com/Homebrew/homebrew-core/commit/29d382e343c517d68c9e7fc2ce3620cee6e15c2a",
     "release": null,
     "repo": "Homebrew/homebrew-core"
   }
