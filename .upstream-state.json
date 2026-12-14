@@ -1,25 +1,25 @@
 {
   "brew": {
     "default_branch": "main",
-    "head_date": "2026-12-07T08:56:08Z",
-    "head_message": "Merge pull request #24938 from dduugg/prefix-walk-single-lstat",
-    "head_sha": "2382914fabf5b30a3a4ea8ef86b1835ce9112d79",
-    "head_url": "https://github.com/Homebrew/brew/commit/2382914fabf5b30a3a4ea8ef86b1835ce9112d79",
+    "head_date": "2026-12-14T14:29:54Z",
+    "head_message": "Merge pull request #25012 from Homebrew/rspec-single-expectation",
+    "head_sha": "6dc6247e844bc7ead43886c3cc9f0e563b0533a0",
+    "head_url": "https://github.com/Homebrew/brew/commit/6dc6247e844bc7ead43886c3cc9f0e563b0533a0",
     "release": {
-      "name": "7.0.19",
-      "published_at": "2026-12-02T19:59:00Z",
-      "tag": "7.0.19",
-      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.19"
+      "name": "7.0.21",
+      "published_at": "2026-12-11T13:03:22Z",
+      "tag": "7.0.21",
+      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.21"
     },
     "repo": "Homebrew/brew"
   },
-  "checked_at": "2026-12-07T09:34:25+00:00",
+  "checked_at": "2026-12-14T15:22:37+00:00",
   "core": {
     "default_branch": "main",
-    "head_date": "2026-12-07T09:20:13Z",
-    "head_message": "Merge pull request #330274 from Homebrew/MikeMcQuaid/dispatch/bombadillo/47785085402",
-    "head_sha": "29d382e343c517d68c9e7fc2ce3620cee6e15c2a",
-    "head_url": "https://github.com/Homebrew/homebrew-core/commit/29d382e343c517d68c9e7fc2ce3620cee6e15c2a",
+    "head_date": "2026-12-14T15:13:10Z",
+    "head_message": "Merge pull request #332122 from Homebrew/bump-mbt-1.2.56",
+    "head_sha": "3b6065314572937dade7a659cd187cd88cbd77cb",
+    "head_url": "https://github.com/Homebrew/homebrew-core/commit/3b6065314572937dade7a659cd187cd88cbd77cb",
     "release": null,
     "repo": "Homebrew/homebrew-core"
   }
