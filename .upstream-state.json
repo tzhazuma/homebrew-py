@@ -1,10 +1,10 @@
 {
   "brew": {
     "default_branch": "main",
-    "head_date": "2026-12-14T14:29:54Z",
-    "head_message": "Merge pull request #25012 from Homebrew/rspec-single-expectation",
-    "head_sha": "6dc6247e844bc7ead43886c3cc9f0e563b0533a0",
-    "head_url": "https://github.com/Homebrew/brew/commit/6dc6247e844bc7ead43886c3cc9f0e563b0533a0",
+    "head_date": "2026-12-21T06:21:17Z",
+    "head_message": "Merge pull request #25088 from Homebrew/uninstall-cask-dependents-first",
+    "head_sha": "3556b4d95cf84fa711342491ca818295588798e3",
+    "head_url": "https://github.com/Homebrew/brew/commit/3556b4d95cf84fa711342491ca818295588798e3",
     "release": {
       "name": "7.0.21",
       "published_at": "2026-12-11T13:03:22Z",
@@ -13,13 +13,13 @@
     },
     "repo": "Homebrew/brew"
   },
-  "checked_at": "2026-12-14T15:22:37+00:00",
+  "checked_at": "2026-12-21T06:58:53+00:00",
   "core": {
     "default_branch": "main",
-    "head_date": "2026-12-14T15:13:10Z",
-    "head_message": "Merge pull request #332122 from Homebrew/bump-mbt-1.2.56",
-    "head_sha": "3b6065314572937dade7a659cd187cd88cbd77cb",
-    "head_url": "https://github.com/Homebrew/homebrew-core/commit/3b6065314572937dade7a659cd187cd88cbd77cb",
+    "head_date": "2026-12-21T06:14:49Z",
+    "head_message": "Merge pull request #333842 from Homebrew/bump-apache-flink-2.4.0",
+    "head_sha": "d85371526d1d36d158f6446cc9d5ab230b94c6ec",
+    "head_url": "https://github.com/Homebrew/homebrew-core/commit/d85371526d1d36d158f6446cc9d5ab230b94c6ec",
     "release": null,
     "repo": "Homebrew/homebrew-core"
   }
