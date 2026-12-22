@@ -8,8 +8,8 @@ Formula 解析、依赖解析、Cellar、bottle 安装、链接/卸载和 receip
 
 > **状态：v0.1 原型（可运行、可测试）**
 >
-> - 1427 个测试通过（另有 6 个 opt-in 测试跳过；`pytest -q`）
-> - 对齐上游 Homebrew **7.0.16**（brew `6973e0be90`，homebrew-core `52e20cf221`）
+> - 1258 个测试通过（另有 175 个 opt-in 测试跳过；`pytest -q`）
+> - 对齐上游 Homebrew **7.0.22**（brew `a0c65db78a`，homebrew-core `ed6580be98`）
 > - 15 个真实 homebrew-core 公式（bash、git、curl、openssl@3、python@3.12 等）与
 >   `brew info --json=v2` 的元数据逐项对比通过
 > - 使用真实 `hello 2.12.3` Formula 完成 autotools 源码构建并运行成功
@@ -159,7 +159,7 @@ Installer(config, loader).install(formula, InstallOptions())
 
 ```bash
 pytest -q
-# 1427 passed, 6 skipped
+# 1258 passed, 175 skipped
 ```
 
 测试覆盖：

@@ -9021,7 +9021,7 @@ def test_github_graphql_pagination_beyond_ten_pages_and_secondary_backoff(
     count_file = tmp_path / "graphql-count.txt"
     paged = tmp_path / "graphql-many-pages"
     paged.write_text(
-        "#!/usr/bin/ruby\n"
+        "#!/usr/bin/env ruby\n"
         'require "json"\n'
         'args = ARGV\n'
         'data_index = args.index("--data")\n'

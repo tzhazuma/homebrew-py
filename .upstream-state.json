@@ -1,25 +1,25 @@
 {
   "brew": {
     "default_branch": "main",
-    "head_date": "2026-12-21T06:21:17Z",
-    "head_message": "Merge pull request #25088 from Homebrew/uninstall-cask-dependents-first",
-    "head_sha": "3556b4d95cf84fa711342491ca818295588798e3",
-    "head_url": "https://github.com/Homebrew/brew/commit/3556b4d95cf84fa711342491ca818295588798e3",
+    "head_date": "2026-12-22T06:09:28Z",
+    "head_message": "Merge pull request #25094 from Homebrew/cask_checksum_platforms",
+    "head_sha": "a0c65db78a9a8fdb84afa16e505c76196969d644",
+    "head_url": "https://github.com/Homebrew/brew/commit/a0c65db78a9a8fdb84afa16e505c76196969d644",
     "release": {
-      "name": "7.0.21",
-      "published_at": "2026-12-11T13:03:22Z",
-      "tag": "7.0.21",
-      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.21"
+      "name": "7.0.22",
+      "published_at": "2026-12-21T20:16:06Z",
+      "tag": "7.0.22",
+      "url": "https://github.com/Homebrew/brew/releases/tag/7.0.22"
     },
     "repo": "Homebrew/brew"
   },
-  "checked_at": "2026-12-21T06:58:53+00:00",
+  "checked_at": "2026-12-22T11:21:58+00:00",
   "core": {
     "default_branch": "main",
-    "head_date": "2026-12-21T06:14:49Z",
-    "head_message": "Merge pull request #333842 from Homebrew/bump-apache-flink-2.4.0",
-    "head_sha": "d85371526d1d36d158f6446cc9d5ab230b94c6ec",
-    "head_url": "https://github.com/Homebrew/homebrew-core/commit/d85371526d1d36d158f6446cc9d5ab230b94c6ec",
+    "head_date": "2026-12-22T09:10:57Z",
+    "head_message": "Merge pull request #334105 from Homebrew/brew-pip-audit-rst-lint-1797928067",
+    "head_sha": "ed6580be98ee3ffcaad4f7459b239f3ec555cf93",
+    "head_url": "https://github.com/Homebrew/homebrew-core/commit/ed6580be98ee3ffcaad4f7459b239f3ec555cf93",
     "release": null,
     "repo": "Homebrew/homebrew-core"
   }
